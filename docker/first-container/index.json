@@ -1,0 +1,22 @@
+{
+  "title": "Docker - Deploy Your First Container",
+  "description": "Learn Docker by deploying your first Nginx container.",
+  "details": {
+    "intro": {
+      "text": "intro.md"
+    },
+    "steps": [
+      {
+        "title": "Deploy Nginx Container",
+        "text": "step1/text.md",
+        "verify": "step1/verify.sh"
+      }
+    ],
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "ubuntu"
+  }
+}
