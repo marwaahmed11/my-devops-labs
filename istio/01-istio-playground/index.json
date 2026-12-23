@@ -2,12 +2,10 @@
   "title": "Istio Playground",
   "description": "Istio Service Mesh Learning Environment",
   "difficulty": "Beginner",
-  "time": "30 minutes",
   "details": {
     "intro": {
       "text": "intro.md",
-      "background": "background.sh",
-      "foreground": "foreground.sh"
+      "background": "background.sh"
     },
     "steps": [
       {
