@@ -1,6 +1,3 @@
-
-## Task 6
-
 Verify that the helloworld endpoint is now inaccessible from the test pod due to mTLS enforcement.
 
 To do so, run:
@@ -21,8 +18,3 @@ command terminated with exit code 56
 This is happening because Istio Injection is not enabled on the test namespace, so traffic from the test pod to the helloworld endpoint is going over plaintext.
 
 But the PeerAuthentication policy is enforcing that all traffic must be mTLS encrypted.
-
-
-```text
-Hello version: v1, instance: helloworld-v1-*****
-```
