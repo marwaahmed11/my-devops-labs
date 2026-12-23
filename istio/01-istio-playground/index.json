@@ -1,7 +1,7 @@
 {
-  "title": "Istio Playground",
-  "description": "Istio Service Mesh Learning Environment",
-  "difficulty": "Beginner",
+  "title": "Istio Authentication Lab",
+  "description": "Configure Authentication in Istio Service Mesh",
+  "difficulty": "Intermediate",
   "details": {
     "intro": {
       "text": "intro.md",
@@ -9,8 +9,32 @@
     },
     "steps": [
       {
-        "title": "Verify Istio Installation",
+        "title": "Task 1 - Introduction",
         "text": "step1.md"
+      },
+      {
+        "title": "Task 2 - Deploy Hello World",
+        "text": "step2.md"
+      },
+      {
+        "title": "Task 3 - Create Test Namespace",
+        "text": "step3.md"
+      },
+      {
+        "title": "Task 4 - Verify Connectivity",
+        "text": "step4.md"
+      },
+      {
+        "title": "Task 5 - Enable STRICT mTLS",
+        "text": "step5.md"
+      },
+      {
+        "title": "Task 6 - Verify mTLS",
+        "text": "step6.md"
+      },
+      {
+        "title": "Task 7 - Analyze Istio",
+        "text": "step7.md"
       }
     ]
   },
