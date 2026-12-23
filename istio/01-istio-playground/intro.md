@@ -1,5 +1,4 @@
 # Welcome to Istio Playground!
-
 In this lab, you will learn how to use the Istio CLI.
 
 ## Prerequisites
