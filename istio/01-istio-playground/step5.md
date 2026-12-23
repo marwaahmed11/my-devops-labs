@@ -1,6 +1,3 @@
-
-## Task 5
-
 Enabling Istio Injection into the `test` namespace would result in the services communicating via mTLS.
 
 However, let's enforce this so that no matter what, mTLS would always be used.
@@ -27,6 +24,3 @@ Apply the policy:
 ```bash
 kubectl apply -f peer-authentication.yaml
 ```
-
-
-## Lab Completed!
