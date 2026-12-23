@@ -1,0 +1,26 @@
+{
+  "title": "Istio Playground",
+  "description": "Practice Istio using istioctl",
+  "difficulty": "Beginner",
+  "time": "15 minutes",
+  "details": {
+    "intro": {
+      "text": "intro.md"
+    },
+    "steps": [
+      {
+        "title": "Verify Istio Environment",
+        "text": "step1.md"
+      }
+    ]
+  },
+  "environment": {
+    "showdashboard": true,
+    "dashboards": [],
+    "uilayout": "terminal",
+    "uimessage1": "Welcome to Istio Playground"
+  },
+  "backend": {
+    "imageid": "kubernetes-kubeadm-1node-4GB"
+  }
+}
