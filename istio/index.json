@@ -1,15 +1,12 @@
 {
   "title": "Istio Labs",
-  "description": "Interactive Istio Service Mesh Labs",
+  "description": "Learn Istio Service Mesh",
   "details": {
     "steps": [
       {
         "title": "Istio Playground",
-        "text": "01-istio-playground/intro.md"
+        "text": "istio/01-istio-playground/intro.md"
       }
     ]
-  },
-  "levels": [
-    "01-istio-playground"
-  ]
+  }
 }
