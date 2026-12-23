@@ -1,7 +1,5 @@
 # Welcome to Istio Playground!
 
-Welcome to your interactive Istio learning environment.
-
 In this lab, you will learn how to use the Istio CLI.
 
 ## Prerequisites
