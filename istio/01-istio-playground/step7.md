@@ -1,6 +1,3 @@
-
-## Task 7
-
 Run:
 
 ```bash
@@ -52,3 +49,6 @@ kubectl exec -ti -n test test -- curl http://helloworld.default.svc.cluster.loca
 ```
 
 Expected response:
+```bash
+Hello version: v1, instance: helloworld-v1-74b848c749-krsb2
+```
