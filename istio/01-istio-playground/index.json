@@ -1,8 +1,22 @@
 {
   "title": "Istio Playground",
-  "description": "Istio learning environment",
+  "description": "Istio Service Mesh Learning Environment",
   "difficulty": "Beginner",
+  "time": "30 minutes",
+  "details": {
+    "intro": {
+      "text": "intro.md",
+      "background": "background.sh",
+      "foreground": "foreground.sh"
+    },
+    "steps": [
+      {
+        "title": "Verify Istio Installation",
+        "text": "step1.md"
+      }
+    ]
+  },
   "backend": {
-    "imageid": "kubernetes-kubeadm-1node"
+    "imageid": "kubernetes-kubeadm-1node-4GB"
   }
 }
