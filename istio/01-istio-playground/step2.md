@@ -1,6 +1,3 @@
-
-## Task 2
-
 Deploy the Hello World application in the default namespace using the YAML file below:
 
 ```bash
