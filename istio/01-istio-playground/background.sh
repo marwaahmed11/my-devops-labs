@@ -19,6 +19,10 @@ done
 
 echo "Kubernetes is ready!"
 
+echo "Checking worker node..."
+
+kubectl get nodes -o wide
+
 echo "Downloading Istio..."
 
 WORKDIR=$(mktemp -d)
@@ -43,18 +47,30 @@ istioctl version --remote=false
 
 echo "Installing Istio control plane..."
 
-istioctl install --set profile=default -y
+istioctl install \
+    --set profile=default \
+    --set components.pilot.k8s.resources.requests.cpu=100m \
+    --set components.pilot.k8s.resources.requests.memory=256Mi \
+    --set components.pilot.k8s.resources.limits.cpu=500m \
+    --set components.pilot.k8s.resources.limits.memory=512Mi \
+    -y
 
-echo "Waiting for Istio..."
+echo "Waiting for Istiod..."
 
 kubectl rollout status deployment/istiod \
     -n istio-system --timeout=300s
 
-kubectl set resources deployment istiod -n istio-system   --requests=cpu=100m,memory=128Mi
+echo "Enabling Istio injection..."
+
+kubectl label namespace default istio-injection=enabled --overwrite
 
 echo "Checking Istio pods..."
 
-kubectl get pods -n istio-system
+kubectl get pods -n istio-system -o wide
+
+echo "Checking Istio service..."
+
+kubectl get svc -n istio-system
 
 echo "Istio installation completed!"
 
