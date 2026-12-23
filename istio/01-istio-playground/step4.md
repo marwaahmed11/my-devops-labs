@@ -1,6 +1,3 @@
-
-## Task 4
-
 Verify that the Hello World application is accessible from the test pod.
 
 From the node, check the services:
