@@ -7,3 +7,8 @@ Note that the default namespace has Istio injection enabled. To verify:
 ```bash
 kubectl get ns --show-labels
 ```
+Enable istio injection in the default namespace.
+
+```bash
+kubectl label namespace default istio-injection=enabled
+```
