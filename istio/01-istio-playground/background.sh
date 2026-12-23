@@ -50,6 +50,8 @@ echo "Waiting for Istio..."
 kubectl rollout status deployment/istiod \
     -n istio-system --timeout=300s
 
+kubectl set resources deployment istiod -n istio-system   --requests=cpu=100m,memory=128Mi
+
 echo "Checking Istio pods..."
 
 kubectl get pods -n istio-system
