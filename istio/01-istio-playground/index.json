@@ -35,7 +35,19 @@
       {
         "title": "Task 7 - Analyze Istio",
         "text": "step7.md"
-      }
+      },
+      {
+        "title": "Task 8 - Disable Sidecar Injection",
+        "text": "step8.md"
+      },
+      {
+        "title": "Task 9 - Apply Namespace-Level PeerAuthentication",
+        "text": "step9.md"
+      },
+      {
+        "title": "Task 10 - Verify PERMISSIVE mTLS Override",
+        "text": "step10.md"
+      },
     ]
   },
   "backend": {
