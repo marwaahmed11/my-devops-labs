@@ -47,7 +47,7 @@
       {
         "title": "Task 10 - Verify PERMISSIVE mTLS Override",
         "text": "step10.md"
-      },
+      }
     ]
   },
   "backend": {
